@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Ordering Form</title>
+</head>
+<body>
+    <center>
+    <br>
+    <div class="box">
+    <h1>Place your orders here</h1>
+    <br>
+
+    <label><b>Menu:</b></label><br>
+    <input type="checkbox" id="chicken" name="kpchicken">
+    <label>Kung Pao Chicken (Php 210)</label><br>
+    <input type="checkbox" id="mami" name="maminoodle">
+    <label>Wonton Mami Noodles (Php 110)</label><br>
+    <input type="checkbox" id="siopao" name="porksiopao">
+    <label>Pork Siopao (Php 50)</label><br>
+    <input type="checkbox" id="siomai" name="siomai">
+    <label>Siomai (Php 50)</label><br>
+    <input type="checkbox" id="pork" name="s&spork">
+    <label>Sweet & Sour Pork (Php 150)</label><br><br><br>
+
+    <label><b>Customer Details:</b></label><br><br>
+    <label>Name:</label><br>
+    <input type="text" id="name"><br><br>
+    <label>Address:</label><br>
+    <input type="text" id="address"><br><br>
+    <label>Phone Number:</label><br>
+    <input type="text" id="number"><br><br>
+
+    <button type="submit" py-click="ordercompute">Place Order</button><br><br>
+
+    <div type="text" id="output"></div><br>
+
+    </div>
+
+    <py-config>
+        [[fetch]]
+        files = ["main.py"]
+    </py-config>
+    <script type="py" src="main.py"></script>
+    </center>
+
+</body>
+</html>
